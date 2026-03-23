@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Ashish Ranjan – Data Science & ML Enthusiast. Portfolio showcasing projects, skills, and achievements."/>
+  <title>Ashish Ranjan | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Cursor glow -->
+  <div id="cursor-glow"></div>
+
+  <!-- Scroll progress bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-name gradient-text">Ashish Ranjan</span>
+        <span class="brand-sub">Data Science &amp; ML</span>
+      </div>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home"         class="nav-link">Home</a>
+        <a href="#about"        class="nav-link">About</a>
+        <a href="#skills"       class="nav-link">Skills</a>
+        <a href="#education"    class="nav-link">Education</a>
+        <a href="#projects"     class="nav-link">Projects</a>
+        <a href="#certificates" class="nav-link">Certificates</a>
+        <a href="#contact"      class="nav-link">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero-section">
+    <!-- Radial glow -->
+    <div class="hero-glow"></div>
+    <!-- Particle canvas -->
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-content" id="hero-content">
+      <p class="hero-eyebrow">Welcome to my portfolio</p>
+      <h1 class="hero-title">
+        <span class="hero-hi">Hi, I'm </span>
+        <span class="gradient-text-animated">Ashish Ranjan</span>
+      </h1>
+      <p class="hero-desc">
+        <span id="typed-role" class="hero-accent">Data Science &amp; ML Enthusiast</span>
+        <span class="typed-cursor">|</span>
+      </p>
+      <div class="hero-cta">
+        <button class="btn-gradient" onclick="scrollToSection('#projects')">View Projects</button>
+        <button class="btn-outline-gradient" onclick="scrollToSection('#contact')">Contact Me</button>
+      </div>
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-pulse"></span>
+        Available for opportunities
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container max-w-5xl">
+      <div class="section-left-header reveal">
+        <div class="section-icon-box" style="--ic:oklch(0.75 0.15 142)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <h2 class="gradient-text section-title-text">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <!-- Visual -->
+        <div class="reveal about-visual-wrap">
+          <div class="about-visual">
+            <div class="about-visual-ring"></div>
+            <div class="about-visual-inner"></div>
+            <div class="about-visual-center">
+              <!-- Terminal icon -->
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:oklch(0.085 0.03 264)"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+            </div>
+            <span class="corner-dot" style="top:12px;left:12px;background:oklch(0.75 0.15 142)"></span>
+            <span class="corner-dot" style="top:12px;right:12px;background:oklch(0.6 0.2 25)"></span>
+            <span class="corner-dot" style="bottom:12px;left:12px;background:oklch(0.75 0.15 142)"></span>
+            <span class="corner-dot" style="bottom:12px;right:12px;background:oklch(0.6 0.2 25)"></span>
+          </div>
+        </div>
+        <!-- Text -->
+        <div class="reveal reveal-delay-1 about-text-wrap">
+          <div class="about-card">
+            <p class="about-p">
+              Hi, I am <span class="gradient-text font-semibold">Ashish Ranjan</span>, a Computer Science undergraduate with a passion for building data-driven solutions and web applications. I specialize in
+              <span class="cyan-text"> Python</span>,
+              <span class="cyan-text"> Data Structures &amp; Algorithms</span>, and
+              <span class="cyan-text"> Machine Learning</span>, with hands-on experience creating dashboards and tools that solve real-world problems.
+            </p>
+            <p class="about-p muted">
+              I thrive on learning by doing — from late-night debugging sessions to shipping projects that make a difference. Always eager to explore new technologies and grow one skill at a time.
+            </p>
+            <div class="about-pills">
+              <span class="skill-pill cyan-pill">Python</span>
+              <span class="skill-pill cyan-pill">DSA</span>
+              <span class="skill-pill cyan-pill">Machine Learning</span>
+              <span class="skill-pill cyan-pill">Dashboards</span>
+              <span class="skill-pill cyan-pill">Web Apps</span>
+            </div>
+            <div class="about-stats">
+              <div class="about-stat">
+                <span class="about-stat-num" data-target="2">0</span>
+                <span class="about-stat-label">Projects</span>
+              </div>
+              <div class="about-stat">
+                <span class="about-stat-num" data-target="3">0</span>
+                <span class="about-stat-label">Certificates</span>
+              </div>
+              <div class="about-stat">
+                <span class="about-stat-num" data-target="742" data-suffix="" data-cgpa="true">0</span>
+                <span class="about-stat-label">CGPA</span>
+              </div>
+              <div class="about-stat">
+                <span class="about-stat-num" data-target="10">0</span>
+                <span class="about-stat-label">Technologies</span>
+              </div>
+            </div>
+            <div class="about-cv-row">
+              <a href="Ashish_Ranjan_CV.pdf" download class="btn-gradient about-cv-btn" id="download-cv-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download CV
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <div class="container max-w-6xl">
+      <div class="section-center-header reveal">
+        <p class="eyebrow-label" style="color:oklch(0.75 0.15 142)">What I Know</p>
+        <h2 class="section-title-lg">Core <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="reveal reveal-delay-1 gradient-border-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-box" style="--ic:oklch(0.75 0.15 142)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 142)" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">C++</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">C</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Java</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Python</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">NumPy</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Pandas</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Matplotlib</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Seaborn</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 142)">Scikit-Learn</span>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-2 gradient-border-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-box" style="--ic:oklch(0.6 0.2 25)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(0.6 0.2 25)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Frameworks</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill" style="--pc:oklch(0.6 0.2 25)">HTML &amp; CSS</span>
+            <span class="skill-pill" style="--pc:oklch(0.6 0.2 25)">React</span>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-3 gradient-border-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-box" style="--ic:oklch(0.7 0.17 162)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(0.7 0.17 162)" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Tools &amp; Platforms</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">MySQL</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">MongoDB</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">Power BI</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">Excel</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">Pivot Tables</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">Jupyter Notebook</span>
+            <span class="skill-pill" style="--pc:oklch(0.7 0.17 162)">Git &amp; GitHub</span>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-4 gradient-border-card">
+          <div class="skill-card-header">
+            <div class="skill-icon-box" style="--ic:oklch(0.75 0.15 80)">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 80)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="skill-cat-title">Soft Skills</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 80)">Adaptability</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 80)">Team Leadership</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 80)">Problem-Solving</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 80)">Analytical Thinking</span>
+            <span class="skill-pill" style="--pc:oklch(0.75 0.15 80)">Attention to Detail</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <div class="container max-w-4xl">
+      <div class="section-left-header reveal">
+        <div class="section-icon-box" style="--ic:oklch(0.6 0.2 25)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        </div>
+        <h2 class="gradient-text section-title-text">Education</h2>
+      </div>
+      <div class="timeline-wrap">
+        <div class="timeline-line"></div>
+        <div class="timeline-items">
+
+          <div class="reveal timeline-item">
+            <div class="tl-dot tl-dot-highlight"></div>
+            <div class="tl-card tl-card-highlight">
+              <div class="tl-card-row">
+                <div>
+                  <h3 class="tl-inst">Lovely Professional University</h3>
+                  <p class="tl-deg">Bachelor of Technology — Computer Science &amp; Engineering</p>
+                </div>
+                <span class="tl-badge tl-badge-highlight">CGPA: 7.42</span>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Aug 2023 – Present
+                </span>
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Punjab, India
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-1 timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-card-row">
+                <div>
+                  <h3 class="tl-inst">Bihar Public School</h3>
+                  <p class="tl-deg">Intermediate (Class 12th)</p>
+                </div>
+                <span class="tl-badge">Percentage: 70%</span>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Apr 2022 – Mar 2023
+                </span>
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Siwan, Bihar
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal reveal-delay-2 timeline-item">
+            <div class="tl-dot"></div>
+            <div class="tl-card">
+              <div class="tl-card-row">
+                <div>
+                  <h3 class="tl-inst">Kendriya Vidyalaya</h3>
+                  <p class="tl-deg">Matriculation (Class 10th)</p>
+                </div>
+                <span class="tl-badge">Percentage: 92%</span>
+              </div>
+              <div class="tl-meta">
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  Apr 2020 – Mar 2021
+                </span>
+                <span class="tl-meta-item">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  Siwan, Bihar
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="container max-w-6xl">
+      <div class="section-center-header reveal">
+        <p class="eyebrow-label" style="color:oklch(0.75 0.15 142)">My Work</p>
+        <h2 class="section-title-lg">Featured <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="reveal reveal-delay-1 project-card gradient-border-card" id="proj-0">
+          <div class="project-img-area">
+            <img src="project_air_quality.png" alt="Air Quality ML Dashboard" class="project-img" />
+            <div class="project-img-overlay"></div>
+            <a href="https://github.com/AshShubh72" target="_blank" rel="noopener noreferrer" class="project-github-btn">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              GitHub
+            </a>
+            <span class="project-category-badge">Machine Learning</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3 class="project-title">Air Quality Prediction &amp; Pollution Classification</h3>
+              <span class="project-date">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                Oct 2025
+              </span>
+            </div>
+            <p class="project-summary">End-to-end ML pipeline to analyze and predict air pollution using real-world environmental data.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span><span class="project-tag">Scikit-Learn</span><span class="project-tag">Pandas</span><span class="project-tag">EDA</span><span class="project-tag">Regression</span><span class="project-tag">Classification</span><span class="project-tag">Clustering</span>
+            </div>
+            <button class="read-more-btn" onclick="toggleProject(0)" id="rm-0">
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              Read More
+            </button>
+            <ul class="project-bullets" id="bullets-0">
+              <li><span class="bullet-dot"></span>Built an end-to-end ML pipeline using PM2.5, NO₂, Ozone, CO, and geographical data.</li>
+              <li><span class="bullet-dot"></span>Detailed EDA and feature engineering to identify pollution trends across cities and monitoring stations.</li>
+              <li><span class="bullet-dot"></span>Regression models (Simple, Multiple, Polynomial, OLS) to forecast pollutant averages.</li>
+              <li><span class="bullet-dot"></span>Classification and clustering: Logistic Regression, Decision Trees, Naive Bayes, KNN, SVM, K-Means, Hierarchical Clustering.</li>
+              <li><span class="bullet-dot"></span>Evaluated with MAE, RMSE, R², Precision, Recall, F1-Score, Confusion Matrix.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="reveal reveal-delay-2 project-card gradient-border-card" id="proj-1">
+          <div class="project-img-area">
+            <img src="project_world_happiness.png" alt="World Happiness Data Science Dashboard" class="project-img" />
+            <div class="project-img-overlay"></div>
+            <a href="https://github.com/AshShubh72" target="_blank" rel="noopener noreferrer" class="project-github-btn">
+              <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              GitHub
+            </a>
+            <span class="project-category-badge">Data Science</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title-row">
+              <h3 class="project-title">World Happiness Index Analysis &amp; Prediction</h3>
+              <span class="project-date">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                April 2025
+              </span>
+            </div>
+            <p class="project-summary">Extensive EDA and ML on global happiness data (2011–2024) to analyze and predict happiness scores.</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span><span class="project-tag">Pandas</span><span class="project-tag">Matplotlib</span><span class="project-tag">Seaborn</span><span class="project-tag">PCA</span><span class="project-tag">K-Means</span><span class="project-tag">Scikit-Learn</span>
+            </div>
+            <button class="read-more-btn" onclick="toggleProject(1)" id="rm-1">
+              <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              Read More
+            </button>
+            <ul class="project-bullets" id="bullets-1">
+              <li><span class="bullet-dot"></span>Analyzed GDP, social support, life expectancy, freedom, generosity, and corruption across countries.</li>
+              <li><span class="bullet-dot"></span>Regression models (Simple, Multiple, Polynomial, OLS) to predict Happiness Score; evaluated with MAE, MSE, RMSE, R².</li>
+              <li><span class="bullet-dot"></span>Classification grouping countries into High/Medium/Low happiness using Logistic Regression, Decision Trees, Naive Bayes, KNN, SVM.</li>
+              <li><span class="bullet-dot"></span>K-Means and Hierarchical Clustering to identify country clusters.</li>
+              <li><span class="bullet-dot"></span>PCA for dimensionality reduction and enhanced visual insights.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section id="certificates" class="section">
+    <div class="container max-w-6xl">
+      <div class="section-center-header reveal">
+        <p class="eyebrow-label" style="color:oklch(0.75 0.15 142)">Achievements</p>
+        <h2 class="section-title-lg"><span class="gradient-text">Certifications</span></h2>
+      </div>
+      <div class="certs-grid">
+
+        <a href="https://www.cipherschools.com/certificate/preview?id=6882296aca64e035786b17ed" target="_blank" rel="noopener noreferrer" class="reveal reveal-delay-1 cert-card gradient-border-card">
+          <div class="cert-icon-box" style="--ic:oklch(0.75 0.15 142)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 142)" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Data Structures and Algorithms</h3>
+            <p class="cert-issuer" style="color:oklch(0.75 0.15 142)">CipherSchools</p>
+            <p class="cert-date">July 2025</p>
+          </div>
+          <div class="cert-link" style="color:oklch(0.75 0.15 142)">
+            <span class="cert-dot" style="background:oklch(0.75 0.15 142)"></span>
+            View Certificate
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </div>
+        </a>
+
+        <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM1/Ecertificates/106/noc25-cs79/Course/NPTEL25CS79S24750118204479977.pdf" target="_blank" rel="noopener noreferrer" class="reveal reveal-delay-2 cert-card gradient-border-card">
+          <div class="cert-icon-box" style="--ic:oklch(0.6 0.2 25)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="oklch(0.6 0.2 25)" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Privacy and Security in Online Social Media</h3>
+            <p class="cert-issuer" style="color:oklch(0.6 0.2 25)">NPTEL (IIT Hyderabad)</p>
+            <p class="cert-date">Apr 2025</p>
+          </div>
+          <div class="cert-link" style="color:oklch(0.6 0.2 25)">
+            <span class="cert-dot" style="background:oklch(0.6 0.2 25)"></span>
+            View Certificate
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </div>
+        </a>
+
+        <a href="https://coursera.org/share/a897d06c2fd443ef1eb347b772ba7d1f" target="_blank" rel="noopener noreferrer" class="reveal reveal-delay-3 cert-card gradient-border-card">
+          <div class="cert-icon-box" style="--ic:oklch(0.75 0.15 142)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 142)" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div class="cert-body">
+            <h3 class="cert-name">Fundamentals of Network Communication</h3>
+            <p class="cert-issuer" style="color:oklch(0.75 0.15 142)">Coursera</p>
+            <p class="cert-date">Nov 2024</p>
+          </div>
+          <div class="cert-link" style="color:oklch(0.75 0.15 142)">
+            <span class="cert-dot" style="background:oklch(0.75 0.15 142)"></span>
+            View Certificate
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container max-w-6xl">
+      <div class="section-center-header reveal">
+        <p class="eyebrow-label" style="color:oklch(0.75 0.15 142)">Reach Out</p>
+        <h2 class="section-title-lg">Get <span class="gradient-text">In Touch</span></h2>
+        <p class="section-desc">I'm always open to discussing new opportunities, collaborations, or just a friendly chat about data science and ML.</p>
+      </div>
+      <div class="contact-grid">
+
+        <a href="mailto:ashishranjan70841@gmail.com" class="reveal reveal-delay-1 contact-card gradient-border-card">
+          <div class="contact-icon-box" style="--ic:oklch(0.75 0.15 142)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 142)" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label" style="color:oklch(0.75 0.15 142)">Email</p>
+            <p class="contact-value">ashishranjan70841@gmail.com</p>
+          </div>
+        </a>
+
+        <a href="tel:+917209043255" class="reveal reveal-delay-2 contact-card gradient-border-card">
+          <div class="contact-icon-box" style="--ic:oklch(0.75 0.15 142)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 142)" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6.29 6.29l.9-.9a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.01z"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label" style="color:oklch(0.75 0.15 142)">Mobile</p>
+            <p class="contact-value">+91-7209043255</p>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/Ashranjan41" target="_blank" rel="noopener noreferrer" class="reveal reveal-delay-3 contact-card gradient-border-card">
+          <div class="contact-icon-box" style="--ic:oklch(0.6 0.2 25)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="oklch(0.6 0.2 25)" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label" style="color:oklch(0.6 0.2 25)">LinkedIn</p>
+            <p class="contact-value">linkedin.com/in/Ashranjan41</p>
+          </div>
+        </a>
+
+        <a href="https://github.com/AshShubh72" target="_blank" rel="noopener noreferrer" class="reveal reveal-delay-4 contact-card gradient-border-card">
+          <div class="contact-icon-box" style="--ic:oklch(0.75 0.15 80)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="oklch(0.75 0.15 80)" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </div>
+          <div class="contact-info">
+            <p class="contact-label" style="color:oklch(0.75 0.15 80)">GitHub</p>
+            <p class="contact-value">github.com/AshShubh72</p>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container max-w-6xl">
+      <nav class="footer-nav">
+        <a href="#home"         class="footer-link">Home</a>
+        <a href="#skills"       class="footer-link">Skills</a>
+        <a href="#projects"     class="footer-link">Projects</a>
+        <a href="#certificates" class="footer-link">Certificates</a>
+        <a href="#contact"      class="footer-link">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="https://github.com/AshShubh72" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="GitHub">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/Ashranjan41" target="_blank" rel="noopener noreferrer" class="footer-icon" aria-label="LinkedIn">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="mailto:ashishranjan70841@gmail.com" class="footer-icon" aria-label="Email">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">&copy; 2025 Ashish Ranjan. Built with ❤️</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
